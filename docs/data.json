@@ -227,18 +227,318 @@
      "blurb": ""
     }
    ]
+  },
+  {
+   "name": "OVO Arena Wembley",
+   "address": "Engineers Way",
+   "postcode": "HA9 0AA",
+   "lat": 51.558134,
+   "lng": -0.28282,
+   "approx": false,
+   "events": [
+    {
+     "title": "PAW Patrol Live! “Heroes Unite”",
+     "url": "https://fever.pxf.io/jRYVPb",
+     "when": "26–28 December 2026, Saturday 13:00 and 16:30; Sunday and Monday 11:00 and 14:30",
+     "price": "£25.35–£58.35 per person",
+     "age": "2–6 (all ages welcome)",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Interactive live show with Ryder and the pups, and a first theatre trip for little ones."
+    }
+   ]
+  },
+  {
+   "name": "Park Theatre",
+   "address": "Clifton Terrace",
+   "postcode": "N4 3JP",
+   "lat": 51.565668,
+   "lng": -0.10841,
+   "approx": false,
+   "events": [
+    {
+     "title": "Comedy Club 4 Kids",
+     "url": "https://parktheatre.co.uk/events/comedy-club-4-kids/",
+     "when": "28 December 2026, 15:00",
+     "price": "£15 per person",
+     "age": "6+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Stand-up for children and families, with no rude bits."
+    }
+   ]
+  },
+  {
+   "name": "St James's Church",
+   "address": "197 Piccadilly",
+   "postcode": "W1J 9LL",
+   "lat": 51.508737,
+   "lng": -0.136565,
+   "approx": false,
+   "events": [
+    {
+     "title": "New Year's Piccadilly Family Concert",
+     "url": "https://www.eventim-light.com/uk/a/63c82ca274fb184f4eebf902/e/6a8486d84bd1070cac89beda",
+     "when": "1 January 2027, 17:30 and 2 January 2027, 17:30",
+     "price": "£21.60–£43.20 per person",
+     "age": "Suitable for all",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Candlelit classics from the Piccadilly Sinfonietta, from The Swan to the Sugar Plum Fairy."
+    }
+   ]
+  },
+  {
+   "name": "Half Moon Young People’s Theatre",
+   "address": "43 White Horse Road",
+   "postcode": "E1 0ND",
+   "lat": 51.513692,
+   "lng": -0.04062,
+   "approx": false,
+   "events": [
+    {
+     "title": "Rise and Fall",
+     "url": "https://www.halfmoon.org.uk/events/rise-and-fall/",
+     "when": "9 January 2027, 11:00 and 14:00",
+     "price": "£9 per person",
+     "age": "2+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A wordless show in a world of balloons, with a stay and play session after."
+    },
+    {
+     "title": "Twinkle Twinkle",
+     "url": "https://www.halfmoon.org.uk/events/twinkle-twinkle/",
+     "when": "16 January 2027, 11:00, 13:00 and 15:00",
+     "price": "£9 per person",
+     "age": "2–6",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A gentle solstice night of puppetry, music and woodland animals for early years."
+    },
+    {
+     "title": "Diesel and Me",
+     "url": "https://www.halfmoon.org.uk/events/diesel-and-me/",
+     "when": "20 January 2027, 11:00 and 14:00",
+     "price": "£9 per person",
+     "age": "5+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A poem-told story of a boy who promises to look after a neighbour's puppy."
+    },
+    {
+     "title": "Pigeon and the Peacock",
+     "url": "https://www.halfmoon.org.uk/events/pigeon-and-the-peacock/",
+     "when": "23 January 2027, 11:00 and 14:00",
+     "price": "£9",
+     "age": "5–10",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Marionettes and live jazz tell how a poet pigeon finds his confidence."
+    }
+   ]
+  },
+  {
+   "name": "The Well Walk Theatre",
+   "address": "49 Willow Road",
+   "postcode": "NW3 1TS",
+   "lat": 51.557575,
+   "lng": -0.174269,
+   "approx": false,
+   "events": [
+    {
+     "title": "The Lion and The Mouse & Other Animated Short Films by Evelyn Lambart",
+     "url": "https://shop.beyonk.com/2wopiy2m/experiences/ex_9gi88ka4fopokxyf",
+     "when": "9–10 January 2027, looping between 13:00 and 18:00",
+     "price": "£7.42 per person",
+     "age": "3+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Wordless hand-painted stop-motion fables, a gentle first trip to the cinema."
+    }
+   ]
+  },
+  {
+   "name": "The Cartoon Museum",
+   "address": "63 Wells Street",
+   "postcode": "W1A 3AE",
+   "lat": 51.517612,
+   "lng": -0.138797,
+   "approx": false,
+   "events": [
+    {
+     "title": "Takeover: 50 Years of 2000 AD & Judge Dredd",
+     "url": "https://www.cartoonmuseum.org/whats-on-exhibitions/50-years-of-2000-ad",
+     "when": "14 January 2027 to 18 April 2027, Tuesday–Saturday 10:30–17:30, Sunday 12:00–16:00",
+     "price": "Free with admission (adults £12, under-18s free); ticket becomes an annual pass",
+     "age": "",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A 2000 AD takeover with original art and a life-sized Judge Dredd statue."
+    }
+   ]
+  },
+  {
+   "name": "Southbank Centre",
+   "address": "Belvedere Road",
+   "postcode": "SE1 8XX",
+   "lat": 51.505768,
+   "lng": -0.1168,
+   "approx": false,
+   "events": [
+    {
+     "title": "Little Readers’ Story Nook",
+     "url": "https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+     "when": "10–12 February 2027, 11:00–17:00",
+     "price": "Free, drop in (no ticket required)",
+     "age": "0–5",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Drop-in interactive storytelling sessions with Niall Moorjani."
+    },
+    {
+     "title": "Home Song",
+     "url": "https://www.southbankcentre.co.uk/whats-on/home-song/",
+     "when": "10 February 2027, 11:00, 12:30 and 14:00",
+     "price": "Free, no ticket required",
+     "age": "0–5",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Playful communal singing with children's songs from Ghana and Grenada."
+    },
+    {
+     "title": "Laaaunch!",
+     "url": "https://www.southbankcentre.co.uk/whats-on/laaaunch/",
+     "when": "10–12 February 2027, 10:30 and 12:30",
+     "price": "Adult + baby £24, 2 adults + baby £36",
+     "age": "0–12 months",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A wordless, musical space adventure where babies explore freely."
+    },
+    {
+     "title": "In the Deep",
+     "url": "https://www.southbankcentre.co.uk/whats-on/in-the-deep/",
+     "when": "10–12 February 2027, Wednesday and Thursday 10:30 and 13:30, Friday 10:30",
+     "price": "Adult + baby £22, 2 adults + baby £34",
+     "age": "0–12 months",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A glowing deep-sea world for babies to roam, with performers Natalie and Stasha."
+    },
+    {
+     "title": "Ceilidh Tots",
+     "url": "https://www.southbankcentre.co.uk/whats-on/ceilidh-tots/",
+     "when": "11 February 2027, 11:00, 12:30 and 14:00",
+     "price": "Free, no ticket required",
+     "age": "0–5",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Live folk music and simple group dances for under-fives and their grown-ups."
+    },
+    {
+     "title": "Double You",
+     "url": "https://www.southbankcentre.co.uk/whats-on/double-you/",
+     "when": "12–14 February 2027, Friday 18:30, Saturday 11:00 and 15:00, Sunday 10:30 and 14:30",
+     "price": "£24 per person",
+     "age": "6+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Acrobatics and live music on both sides of a fabric wall."
+    },
+    {
+     "title": "Body Odyssey",
+     "url": "https://www.southbankcentre.co.uk/whats-on/body-odyssey/",
+     "when": "13–14 February 2027, Saturday 15:30 and 18:30, Sunday 12:00 and 14:30",
+     "price": "£12.50–£16 per person",
+     "age": "5+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Dress up as blood cells and journey through glowing inflatable organs."
+    },
+    {
+     "title": "The Snow Queen",
+     "url": "https://www.southbankcentre.co.uk/whats-on/the-snow-queen/",
+     "when": "13–15 February 2027, various times each day (see website)",
+     "price": "£14–£22 per person",
+     "age": "3–8",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A puppet-and-song retelling where a little mouse sets out to rescue her friend."
+    },
+    {
+     "title": "BBC CBeebies: Andy & Jen’s Global Adventures",
+     "url": "https://www.southbankcentre.co.uk/whats-on/bbc-cbeebies-andy-jens-global-adventures/",
+     "when": "14 February 2027, 11:00 and 14:00",
+     "price": "£14–£34 per person",
+     "age": "3+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Andy and Jen travel the world with the BBC Concert Orchestra."
+    },
+    {
+     "title": "Who Let the Gods Out?",
+     "url": "https://www.southbankcentre.co.uk/whats-on/who-let-the-gods-out/",
+     "when": "16–20 February 2027, various times (see website)",
+     "price": "£20–£34 per person",
+     "age": "7+",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "Elliot teams up with Greek gods to save the world and his mum."
+    }
+   ]
+  },
+  {
+   "name": "The Royal Institution of Great Britain",
+   "address": "21 Albemarle Street",
+   "postcode": "W1S 4BS",
+   "lat": 51.509947,
+   "lng": -0.142554,
+   "approx": false,
+   "events": [
+    {
+     "title": "Animal dissection live 2027",
+     "url": "https://www.rigb.org/whats-on/animal-dissection-live-2027",
+     "when": "17 April 2027, 13:00–17:00",
+     "price": "Adults £19.36, under-16s £13.10",
+     "age": "Suitable for all",
+     "category": "later",
+     "list": "golden",
+     "featured": false,
+     "blurb": "A live animal dissection with Ben Garrod and Jess French, likely to sell out."
+    }
+   ]
   }
  ],
  "counts": {
   "weekend": 9,
   "ongoing": 1,
   "later": 2,
-  "golden": 0
+  "golden": 20
  },
  "golden_source": {
-  "subject": "The Golden Ticket #92: Events to book right now",
-  "issued": "2026-11-25",
-  "label": "Golden Ticket #92",
-  "url": "https://www.dadsinlondon.com/p/golden-ticket-92"
+  "subject": "The Golden Ticket #94: Events to book right now",
+  "issued": "2026-12-09",
+  "label": "Golden Ticket #94",
+  "url": "https://www.dadsinlondon.com/p/golden-ticket-94"
  }
 }
