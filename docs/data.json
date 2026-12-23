@@ -1,29 +1,61 @@
 {
  "source": {
-  "subject": "67 things to do in London this weekend with the kids (12–13 December)",
-  "issued": "2026-12-09",
-  "weekend_label": "12–13 December",
-  "url": "https://www.dadsinlondon.com/p/67-things-to-do-in-london-this-weekend-with-the-kids-12-13-december"
+  "subject": "54 things to do in London this weekend with the kids (26–27 December) – and over Twixmas",
+  "issued": "2026-12-23",
+  "weekend_label": "26–27 December",
+  "url": "https://www.dadsinlondon.com/p/54-things-to-do-in-london-this-weekend-with-the-kids-26-27-december-and-over-twixmas"
  },
  "venues": [
   {
-   "name": "London Museum",
-   "address": "West Smithfield",
-   "postcode": "EC1A 9AG",
-   "lat": 51.517981,
-   "lng": -0.104535,
+   "name": "Eclipso London",
+   "address": "Venue Basement Floor, 213–219 Camden High Street",
+   "postcode": "NW1 7BT",
+   "lat": 51.5393,
+   "lng": -0.143218,
    "approx": false,
    "events": [
     {
-     "title": "London Museum",
-     "url": "https://www.londonmuseum.org.uk",
-     "when": "Daily (Sunday–Thursday 10:00–18:00, Friday and Saturday 10:00–23:00)",
-     "price": "FREE – booking required for the first couple of months",
-     "age": "",
+     "title": "Everest: The First Ascent – An Immersive Exhibition in VR",
+     "url": "https://fever.pxf.io/dyJAQQ",
+     "when": "Wednesday–Sunday until 21 February (Wednesday–Friday 11:00–20:00, Saturday and Sunday 10:00–20:00); closed Christmas Day",
+     "price": "Adults £27.50, 8–17s £21.50, family bundle (2 adults, 2 children) £21.50 each",
+     "age": "8+ (under-8s not allowed)",
      "category": "ongoing",
      "list": "",
      "featured": true,
-     "blurb": "Dad's verdict on the new museum: lovely basement and Great Fire display, but chilly upstairs."
+     "blurb": "A 40-minute VR climb of Everest following Hillary and Tenzing, no acclimatising needed."
+    }
+   ]
+  },
+  {
+   "name": "Jacksons Lane Arts Centre",
+   "address": "269a Archway Road",
+   "postcode": "N6 5AA",
+   "lat": 51.57711,
+   "lng": -0.146368,
+   "approx": false,
+   "events": [
+    {
+     "title": "There’s a Monster in Your (Christmas) Show",
+     "url": "https://www.jacksonslane.org.uk/events/theres-a-monster-in-your-christmas-show/",
+     "when": "Daily until 28 December, 11:00 and 15:00; closed Christmas Day and Boxing Day",
+     "price": "£10–£17.50 per person",
+     "age": "3+",
+     "category": "weekend",
+     "list": "",
+     "featured": true,
+     "blurb": "Tom Fletcher's monster escapes the printed page in a Christmas stage show."
+    },
+    {
+     "title": "The Ultimate Bubble Show",
+     "url": "https://www.jacksonslane.org.uk/events/the-ultimate-bubble-show/",
+     "when": "Daily 30 December–3 January, 11:00 and 15:00 (including New Year’s Day)",
+     "price": "£10–£15 per person",
+     "age": "suitable for all",
+     "category": "later",
+     "list": "",
+     "featured": false,
+     "blurb": ""
     }
    ]
   },
@@ -36,387 +68,371 @@
    "approx": false,
    "events": [
     {
-     "title": "The Gruffalo",
-     "url": "https://sohotheatre.com/events/the-gruffalo/",
-     "when": "Saturday 12–Sunday 13 December, 10:30 and 13:30",
-     "price": "£15–£28 per person",
-     "age": "3+",
-     "category": "weekend",
-     "list": "",
-     "featured": true,
-     "blurb": "A hour-long stage version of the mouse who bluffs his way past predators."
-    }
-   ]
-  },
-  {
-   "name": "The Garden Cinema",
-   "address": "39-41 Parker Street",
-   "postcode": "WC2B 5PQ",
-   "lat": 51.516228,
-   "lng": -0.12137,
-   "approx": false,
-   "events": [
-    {
-     "title": "Miracle on 34th Street (1994)",
-     "url": "https://www.thegardencinema.co.uk/film/miracle-on-34th-street-1994/",
-     "when": "Saturday 12 and Sunday 13 December, 11:00",
-     "price": "Pay what you can (£0, £3, £6, £9 or £12 per person)",
-     "age": "7+ (rated PG)",
-     "category": "weekend",
-     "list": "",
-     "featured": true,
-     "blurb": "The Christmas remake critics disliked, screened with a free children's activity on Sunday."
-    }
-   ]
-  },
-  {
-   "name": "Church Hall",
-   "address": "26 Exmouth Market",
-   "postcode": "EC1R 4QE",
-   "lat": 51.525848,
-   "lng": -0.108893,
-   "approx": false,
-   "events": [
-    {
-     "title": "Mrs H Sings Festive Fundraiser",
-     "url": "https://www.ticketsource.com/singalong-songs-cic",
-     "when": "Saturday 12 December, 11:00 and 14:30",
-     "price": "Adults £21.68, children £13.01",
-     "age": "suitable for all",
-     "category": "weekend",
-     "list": "",
-     "featured": true,
-     "blurb": "Silly, musical Christmas singalong from a much-loved local children's band."
-    }
-   ]
-  },
-  {
-   "name": "The Castle Play Space",
-   "address": "370 Grove Green Road, Leyton",
-   "postcode": "E11 4AJ",
-   "lat": 51.566352,
-   "lng": 0.002088,
-   "approx": false,
-   "events": [
-    {
-     "title": "Mrs H Sings at The Castle Play Space",
-     "url": "https://www.happity.co.uk/venues/baby-groups-london-the-castle-play-space",
-     "when": "Sunday 13 December, 10:00 and 11:15",
-     "price": "",
-     "age": "suitable for all",
-     "category": "weekend",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    }
-   ]
-  },
-  {
-   "name": "Walthamstow Trades Hall",
-   "address": "61–63 Tower Hamlets Road",
-   "postcode": "E17 4RQ",
-   "lat": 51.587975,
-   "lng": -0.018847,
-   "approx": false,
-   "events": [
-    {
-     "title": "Mrs H Sings at Walthamstow Trades Hall",
-     "url": "https://wegottickets.com/f/32263",
-     "when": "Saturday 19 December, 14:30",
-     "price": "",
-     "age": "suitable for all",
-     "category": "later",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    }
-   ]
-  },
-  {
-   "name": "Discover Children’s Story Centre",
-   "address": "383–387 High Street",
-   "postcode": "E15 4QZ",
-   "lat": 51.539035,
-   "lng": -0.000163,
-   "approx": false,
-   "events": [
-    {
-     "title": "Mrs H Sings a Festive Celebration",
-     "url": "https://discover.org.uk/event/mrs-h-sings-a-festive-celebration/",
-     "when": "Sunday 20 December, 10:30 and 12:30",
-     "price": "",
-     "age": "suitable for all",
-     "category": "later",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    }
-   ]
-  },
-  {
-   "name": "St Martin-in-the-Fields",
-   "address": "Trafalgar Square",
-   "postcode": "WC2N 4JJ",
-   "lat": 51.50913455633805,
-   "lng": -0.12491583802816897,
-   "approx": true,
-   "events": [
-    {
-     "title": "Carols by Candlelight",
-     "url": "https://www.stmartin-in-the-fields.org/whats-on/carols-by-candlelight/",
-     "when": "Saturday 12 and Sunday 13 December (also Wednesday 16 December), 19:30",
-     "price": "Adults £17.50–£39.50, under-12s £5",
-     "age": "suitable for all",
-     "category": "weekend",
-     "list": "",
-     "featured": true,
-     "blurb": "Candlelit concert from O Holy Night to Walking in the Air, with six audience carols."
-    },
-    {
-     "title": "The Joys of Christmas by Candlelight",
-     "url": "https://www.stmartin-in-the-fields.org/whats-on/the-joys-of-christmas-by-candlelight/",
-     "when": "Saturday 12 December, 16:00",
-     "price": "Adults £19–£27.50, under-12s £5",
-     "age": "suitable for all",
-     "category": "weekend",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    },
-    {
-     "title": "Festive Family Carols with St Martin’s Junior Choir",
-     "url": "https://www.stmartin-in-the-fields.org/whats-on/festive-family-carols-with-st-martins-junior-choir/",
-     "when": "Saturday 12 December, 14:00",
-     "price": "Adults £19–£27.50, under-12s £5",
-     "age": "suitable for all",
-     "category": "weekend",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    },
-    {
-     "title": "Nine Lessons and Carols",
-     "url": "https://www.stmartin-in-the-fields.org/?s=nine+lessons+and+carols",
-     "when": "Sunday 13 December, 15:00 and 17:00",
-     "price": "FREE",
-     "age": "suitable for all",
-     "category": "weekend",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    }
-   ]
-  },
-  {
-   "name": "Barbican Centre",
-   "address": "Silk Street",
-   "postcode": "EC2Y 8DS",
-   "lat": 51.519961,
-   "lng": -0.094103,
-   "approx": false,
-   "events": [
-    {
-     "title": "Family Film Club: Marcel Father Christmas and the Pizza Delivery Boy",
-     "url": "https://www.barbican.org.uk/whats-on/2026/event/family-film-club-marcel-father-christmas-and-the-pizza-deli",
-     "when": "Saturday 12 December, 11:00",
-     "price": "Adults £5, under-18s £2.50",
-     "age": "6+",
-     "category": "weekend",
-     "list": "",
-     "featured": false,
-     "blurb": ""
-    },
-    {
-     "title": "Shaun the Sheep: The Beast of Mossy Bottom",
-     "url": "https://www.barbican.org.uk/whats-on/2027/event/family-film-club-shaun-the-sheep-the-beast",
-     "when": "6 February 2027, 11:00",
-     "price": "Adults £5, under-18s £2.50",
+     "title": "The Nutcracker and the Mouse King",
+     "url": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king/",
+     "when": "Daily until 3 January, various performance times (see website); closed Christmas Day, Boxing Day and New Year’s Day",
+     "price": "£15–£38 per person",
      "age": "4+",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Aardman stop-motion fun on the big screen as Shaun hunts a mysterious beast."
-    },
+     "category": "ongoing",
+     "list": "",
+     "featured": true,
+     "blurb": "A wilder, funnier Nutcracker with puppets, poo jokes and musical mice."
+    }
+   ]
+  },
+  {
+   "name": "Prince Charles Cinema",
+   "address": "7 Leicester Place",
+   "postcode": "WC2H 7BY",
+   "lat": 51.511495,
+   "lng": -0.130212,
+   "approx": false,
+   "events": [
     {
-     "title": "Arrietty",
-     "url": "https://www.barbican.org.uk/whats-on/2027/event/family-film-club-arrietty",
-     "when": "13 February 2027, 11:00",
-     "price": "Adults £5, under-18s £2.50",
-     "age": "6+",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Studio Ghibli's tiny Borrowers story, shown on the big screen."
-    },
+     "title": "Willy Wonka and the Chocolate Factory (1971 film)",
+     "url": "https://princecharlescinema.com/film/23059931/willy-wonka-and-the-chocolate-factory/",
+     "when": "Sunday 27 December, 11:30",
+     "price": "£15.25 per person",
+     "age": "rated U",
+     "category": "weekend",
+     "list": "",
+     "featured": true,
+     "blurb": "The classic 1971 Gene Wilder film on the big screen on Sunday morning."
+    }
+   ]
+  },
+  {
+   "name": "Hyde Park Winter Wonderland",
+   "address": "Hyde Park",
+   "postcode": "W2 2UH",
+   "lat": 51.507999,
+   "lng": -0.166252,
+   "approx": false,
+   "events": [
     {
-     "title": "A Shuffle of Shorts",
-     "url": "https://www.barbican.org.uk/whats-on/2027/event/family-film-club-a-shuffle-of-shorts",
-     "when": "27 February 2027, 11:00",
-     "price": "Adults £5, under-18s £2.50",
+     "title": "Winter Wonderland",
+     "url": "https://hydeparkwinterwonderland.com",
+     "when": "Daily until 3 January, various opening times (see website); closed Christmas Day",
+     "price": "Entry £5.50–£8.25 per person (under-3s free); rides and attractions cost extra",
+     "age": "",
+     "category": "ongoing",
+     "list": "",
+     "featured": true,
+     "blurb": "Rides, markets, an ice rink and Santa Land; go early before the evening crowds."
+    }
+   ]
+  },
+  {
+   "name": "Polka Theatre",
+   "address": "240 The Broadway",
+   "postcode": "SW19 1SB",
+   "lat": 51.419706,
+   "lng": -0.194497,
+   "approx": false,
+   "events": [
+    {
+     "title": "Peter Pan",
+     "url": "https://polkatheatre.com/event/peter-pan/",
+     "when": "Daily until 24 January, 11:00 and 14:30; closed Christmas Day, Boxing Day, New Year’s Eve and New Year’s Day",
+     "price": "£12.50 per person",
+     "age": "5–12",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "Stratford East",
+   "address": "Gerry Raffles Square",
+   "postcode": "E15 1BN",
+   "lat": 51.542513,
+   "lng": 0.000984,
+   "approx": false,
+   "events": [
+    {
+     "title": "Robin Hood and the Merry Mandem",
+     "url": "https://www.stratfordeast.com/whats-on/robin-hood",
+     "when": "Daily until 2 January, various performance times (see website); closed Christmas Day and New Year’s Day",
+     "price": "Adults £29–£46 (approx), under-17s £15–£25.50 (approx)",
+     "age": "suitable for all",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "The Postal Museum",
+   "address": "15–20 Phoenix Place",
+   "postcode": "WC1X 0DA",
+   "lat": 51.524762,
+   "lng": -0.114056,
+   "approx": false,
+   "events": [
+    {
+     "title": "The Jolly Christmas Postman Challenge!",
+     "url": "https://www.postalmuseum.org/event/the-jolly-christmas-postman-challenge/",
+     "when": "Confusing opening dates over Christmas, but open on 27 December and New Year’s Day – see website booking page",
+     "price": "£3 per person in addition to museum admission (adults £20.50, 2–17s £11, under-2s free)",
+     "age": "2+",
+     "category": "weekend",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "Royal Hospital Chelsea",
+   "address": "London Gate, Royal Hospital Road",
+   "postcode": "SW3 4SR",
+   "lat": 51.487401,
+   "lng": -0.157313,
+   "approx": false,
+   "events": [
+    {
+     "title": "Chelsea Winter Village",
+     "url": "https://chelseawintervillage.com",
+     "when": "Daily until 28 December, 16:30–20:30; closed Christmas Day",
+     "price": "Trail: adults £18–£29.95, 3–15s £12–£19.95, under-3s free (Winter Village is free to enter; activities cost extra)",
+     "age": "",
+     "category": "weekend",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "Wilton’s Music Hall",
+   "address": "Graces Alley",
+   "postcode": "E1 8JB",
+   "lat": 51.510613,
+   "lng": -0.066938,
+   "approx": false,
+   "events": [
+    {
+     "title": "The Little Match Girl",
+     "url": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
+     "when": "Daily until 2 January, various performance times (see website); closed Christmas Day, Boxing Day, 27 December and New Year’s Day",
+     "price": "Adults £18–£35, 12–16s £15.50–£32.50, under-12s £10–£27",
      "age": "5+",
-     "category": "later",
-     "list": "golden",
+     "category": "ongoing",
+     "list": "",
      "featured": false,
-     "blurb": "A mixed bag of animated shorts from around the world in many styles."
+     "blurb": ""
     }
    ]
   },
   {
-   "name": "Half Moon Young People’s Theatre",
-   "address": "43 White Horse Road",
-   "postcode": "E1 0ND",
-   "lat": 51.513692,
-   "lng": -0.04062,
+   "name": "The Clapham Grand",
+   "address": "21–25 St John's Hill",
+   "postcode": "SW11 1TT",
+   "lat": 51.462906,
+   "lng": -0.170032,
    "approx": false,
    "events": [
     {
-     "title": "Baby Bear",
-     "url": "https://www.halfmoon.org.uk/events/baby-bear/",
-     "when": "Friday 5 and Saturday 6 February 2027, Friday 10:00, 11:30, 13:00 and 14:30; Saturday 10:30, 12:00, 13:30 and 15:00",
-     "price": "£9 per person",
-     "age": "0–18 months / 18 months–3 years (see timings)",
+     "title": "CATSEYE – the ultimate KATSEYE tribute experience!",
+     "url": "https://claphamgrand.com/event/catseye-4/",
+     "when": "Tuesday 29 December, 11:00",
+     "price": "£28.24 per person (all standing tickets)",
+     "age": "strictly 4+",
      "category": "later",
-     "list": "golden",
+     "list": "",
      "featured": false,
-     "blurb": "Nature-inspired puppetry show for babies and toddlers, with a stay-and-play session after."
-    },
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "OVO Arena Wembley",
+   "address": "Engineers Way",
+   "postcode": "HA9 0AA",
+   "lat": 51.558134,
+   "lng": -0.28282,
+   "approx": false,
+   "events": [
     {
-     "title": "At Sea",
-     "url": "https://www.halfmoon.org.uk/events/at-sea/",
-     "when": "20 February 2027, 11:00 and 14:00",
-     "price": "£9 per person",
-     "age": "6+",
-     "category": "later",
-     "list": "golden",
+     "title": "PAW Patrol Live! “Heroes Unite”",
+     "url": "https://fever.pxf.io/jRYVPb",
+     "when": "Saturday 26 December, 13:00 and 16:30; Sunday 27 and Monday 28 December, 11:00 and 14:30",
+     "price": "£23.35–£58.35 per person",
+     "age": "designed for 2–6",
+     "category": "weekend",
+     "list": "",
      "featured": false,
-     "blurb": "Non-verbal puppet adventure as a sailor hunts for a stolen heart compass."
-    },
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "National Theatre",
+   "address": "Upper Ground, South Bank",
+   "postcode": "SE1 9PX",
+   "lat": 51.506866,
+   "lng": -0.11406,
+   "approx": false,
+   "events": [
     {
-     "title": "Noori and her Fantastical World",
-     "url": "https://www.halfmoon.org.uk/events/noori-and-her-fantastical-world/",
-     "when": "27 February 2027, 11:00 and 14:00",
-     "price": "£9 per person",
-     "age": "4+",
-     "category": "later",
-     "list": "golden",
+     "title": "The Jungle Book",
+     "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
+     "when": "Monday–Saturday until 6 February, various performance times (see website); closed 24–27 December",
+     "price": "£25–£105 per person, plus £4 fee per booking",
+     "age": "8+",
+     "category": "ongoing",
+     "list": "",
      "featured": false,
-     "blurb": "Non-verbal Kathak and contemporary dance-theatre with puppets and masks."
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "The O2",
+   "address": "Peninsula Square",
+   "postcode": "SE10 0DX",
+   "lat": 51.502194,
+   "lng": 0.002819,
+   "approx": false,
+   "events": [
+    {
+     "title": "Snow Globe Climb at the O2",
+     "url": "https://www.upattheo2.co.uk/products/detail/snow-globe-climb",
+     "when": "Daily until 3 January, slots between 11:00 and 18:00; closed 24–26 December and New Year’s Day",
+     "price": "£44–£53 per person",
+     "age": "strictly 8+",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "Immerse LDN",
+   "address": "ExCeL Waterfront, Royal Victoria Dock, 1 Western Gateway",
+   "postcode": "E16 1XL",
+   "lat": 51.508134,
+   "lng": 0.028673,
+   "approx": false,
+   "events": [
+    {
+     "title": "House of Dreamers",
+     "url": "https://fever.pxf.io/4agm30",
+     "when": "Daily until 28 February, Monday–Thursday and Sunday 10:00–19:00; Friday 10:00–20:00; Saturday 09:00–20:00; closed Christmas Day",
+     "price": "Adults £28.90, 4–12s £23.90, under-4s free (bundles: 4–6 people at £24.90 each); 10% off with code DILHOD",
+     "age": "suitable for all",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "London Museum",
+   "address": "West Smithfield",
+   "postcode": "EC1A 9AG",
+   "lat": 51.517981,
+   "lng": -0.104535,
+   "approx": false,
+   "events": [
+    {
+     "title": "London Museum",
+     "url": "https://www.londonmuseum.org.uk/",
+     "when": "Daily (Sunday–Thursday 10:00–18:00, Friday and Saturday 10:00–23:00); closed 24–26 December",
+     "price": "FREE – booking required for the first couple of months",
+     "age": "",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "Park Theatre",
+   "address": "Clifton Terrace, Finsbury Park",
+   "postcode": "N4 3JP",
+   "lat": 51.565668,
+   "lng": -0.10841,
+   "approx": false,
+   "events": [
+    {
+     "title": "A Dickens of a Christmas",
+     "url": "https://parktheatre.co.uk/events/a-dickens-of-a-christmas/",
+     "when": "Until Saturday 9 January, various performance times (see website); closed Christmas Day and New Year’s Day",
+     "price": "£15–£27 per person",
+     "age": "10+",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "name": "artsdepot",
+   "address": "5 Nether Street",
+   "postcode": "N12 0GA",
+   "lat": 51.612818,
+   "lng": -0.176705,
+   "approx": false,
+   "events": [
+    {
+     "title": "Aliens Love Panta Claus",
+     "url": "https://www.artsdepot.co.uk/event/aliens-love-panta-claus",
+     "when": "Until Sunday 3 January, various performance times (see website); closed Christmas Day and New Year’s Day",
+     "price": "From £15 per person",
+     "age": "3+",
+     "category": "ongoing",
+     "list": "",
+     "featured": false,
+     "blurb": ""
     }
    ]
   },
   {
    "name": "Southbank Centre",
-   "address": "Belvedere Road",
+   "address": "Queen Elizabeth Hall, Belvedere Road",
    "postcode": "SE1 8XX",
    "lat": 51.505768,
    "lng": -0.1168,
    "approx": false,
    "events": [
     {
-     "title": "Kolofu",
-     "url": "https://www.southbankcentre.co.uk/whats-on/kolofu/",
-     "when": "13–15 February 2027, Saturday 10:30 and 12:30; Sunday 10:30, 12:30 and 14:30; Monday 10:30 and 12:30",
-     "price": "£16 per person",
+     "title": "There's a Bear on My Chair",
+     "url": "https://www.southbankcentre.co.uk/whats-on/theres-a-bear-on-my-chair/",
+     "when": "Until Sunday 3 January, various performance times (see website); closed Christmas Day, Boxing Day and New Year’s Day",
+     "price": "From £17 per person, under-18-months free on an adult's lap",
      "age": "2–7",
-     "category": "later",
-     "list": "golden",
+     "category": "ongoing",
+     "list": "",
      "featured": false,
-     "blurb": "Colourful music-and-movement show for little ones about identity and diversity."
+     "blurb": ""
     },
     {
-     "title": "Do You Have What It Takes to Be an Astronaut?",
-     "url": "https://www.southbankcentre.co.uk/whats-on/do-you-have-what-it-takes-to-be-an-astronaut/",
-     "when": "20 February 2027, 15:00",
-     "price": "£8–£14 per person",
-     "age": "7+",
-     "category": "later",
-     "list": "golden",
+     "title": "Cirque Alice",
+     "url": "https://www.southbankcentre.co.uk/whats-on/cirque-alice",
+     "when": "Until Sunday 3 January, various performance times (see website); closed Christmas Day",
+     "price": "From £35 per person, babies aged 18 months and under free on an adult's lap",
+     "age": "5+",
+     "category": "ongoing",
+     "list": "",
      "featured": false,
-     "blurb": "Hands-on science show about training, living and surviving in space."
-    },
-    {
-     "title": "Fantastic Fiction with The Children’s Booker Prize",
-     "url": "https://www.southbankcentre.co.uk/whats-on/fantastic-fiction-with-the-childrens-booker-prize/",
-     "when": "20 February 2027, 11:00",
-     "price": "£8–£14",
-     "age": "8+",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Frank Cottrell-Boyce and Patrice Lawrence on how great children's stories are made."
-    },
-    {
-     "title": "WOW Under-10s Feminist Corner: Ages 6&7",
-     "url": "https://www.southbankcentre.co.uk/whats-on/wow-under-10s-feminist-corner-ages-6-7/",
-     "when": "6 March 2027, 10:30",
-     "price": "£5 per child (+ £4 booking fee)",
-     "age": "6–7",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Creative workshop on equality for young children, part of WOW Festival."
-    },
-    {
-     "title": "WOW Under-10s Feminist Corner: Ages 8–10",
-     "url": "https://www.southbankcentre.co.uk/whats-on/wow-under-10s-feminist-corner-ages-8-10/",
-     "when": "7 March 2027, 10:30",
-     "price": "£5 per child (+ £4 booking fee)",
-     "age": "8–10",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Interactive session on equality and starting your own mini campaign."
-    }
-   ]
-  },
-  {
-   "name": "The Albany",
-   "address": "Douglas Way",
-   "postcode": "SE8 4AG",
-   "lat": 51.477877,
-   "lng": -0.027409,
-   "approx": false,
-   "events": [
-    {
-     "title": "Mother Deer",
-     "url": "https://www.thealbany.org.uk/events/mother-deer",
-     "when": "27 February 2027, 11:00 and 15:30",
-     "price": "£12 per person",
-     "age": "3+",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Aerial, dance and sensory theatre telling a winter solstice folk tale."
-    }
-   ]
-  },
-  {
-   "name": "The Royal Institution of Great Britain",
-   "address": "21 Albemarle Street",
-   "postcode": "W1S 4BS",
-   "lat": 51.509947,
-   "lng": -0.142554,
-   "approx": false,
-   "events": [
-    {
-     "title": "The Maths, The Myths, The Legends",
-     "url": "https://www.rigb.org/whats-on/maths-myths-legends-family",
-     "when": "20 March 2027, 14:00–15:15",
-     "price": "Adults £17.06, under-16s £10.85",
-     "age": "7–13",
-     "category": "later",
-     "list": "golden",
-     "featured": false,
-     "blurb": "Sums of Anarchy bring mathemagical tricks and silly maths jokes."
+     "blurb": ""
     }
    ]
   }
  ],
  "counts": {
-  "weekend": 9,
-  "ongoing": 1,
+  "weekend": 5,
+  "ongoing": 14,
   "later": 2,
-  "golden": 13
+  "golden": 0
  },
  "golden_source": {
   "subject": "The Golden Ticket #95: Events to book right now",
