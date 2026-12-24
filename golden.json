@@ -1,9 +1,88 @@
 {
   "source": {
-    "subject": "The Golden Ticket #95: Events to book right now",
-    "issued": "2026-12-16",
-    "label": "Golden Ticket #95",
-    "url": "https://www.dadsinlondon.com/p/golden-ticket-95"
+    "subject": "The Golden Ticket #96: Events to book right now",
+    "issued": "2026-12-23",
+    "label": "Golden Ticket #96",
+    "url": "https://www.dadsinlondon.com/p/golden-ticket-96"
   },
-  "events": []
+  "events": [
+    {
+      "title": "Colour in Motion",
+      "url": "https://www.halfmoon.org.uk/events/colour-in-motion/",
+      "venue": "Half Moon Young People’s Theatre",
+      "address": "43 White Horse Road",
+      "postcode": "E1 0ND",
+      "when": "Friday 5–Saturday 6 March 2027; Friday at 12:00 and 14:00; Saturday at 11:00, 13:00 and 15:00",
+      "price": "£9 per person",
+      "age": "0–12 months",
+      "category": "later",
+      "featured": false,
+      "blurb": "A non-verbal sensory dance show for babies, with play afterwards."
+    },
+    {
+      "title": "Big Red Bath",
+      "url": "https://www.thealbany.org.uk/events/big-red-bath",
+      "venue": "The Albany",
+      "address": "Douglas Way",
+      "postcode": "SE8 4AG",
+      "when": "Saturday 6 March 2027, 11:30 and 14:00",
+      "price": "£12 per person",
+      "age": "2–5",
+      "category": "later",
+      "featured": false,
+      "blurb": "A musical bathtime adventure based on the picture book."
+    },
+    {
+      "title": "Mary Cassatt: Radical Impressionist",
+      "url": "https://www.npg.org.uk/whatson/exhibitions/2027/mary-cassatt-radical-impressionist",
+      "venue": "National Portrait Gallery",
+      "address": "St Martin's Place",
+      "postcode": "WC2H 0HE",
+      "when": "Thursday 11 March–Sunday 13 June 2027, 10:30–18:00 (Friday and Saturday 10:30–21:00)",
+      "price": "Adults £25, 12–18s £5, under-12s free",
+      "age": "",
+      "category": "later",
+      "featured": false,
+      "blurb": "The UK's first Cassatt retrospective, with children free."
+    },
+    {
+      "title": "Curious Investigators",
+      "url": "https://www.halfmoon.org.uk/events/curious-investigators/",
+      "venue": "Half Moon Young People’s Theatre",
+      "address": "43 White Horse Road",
+      "postcode": "E1 0ND",
+      "when": "Friday 12–Saturday 13 March 2027; Friday at 10:30 and 13:30; Saturday at 11:00 and 14:00",
+      "price": "£9 per person",
+      "age": "3–7",
+      "category": "later",
+      "featured": false,
+      "blurb": "An interactive engineering show about rescuing a mysterious egg, plus a making session."
+    },
+    {
+      "title": "Baby Bear",
+      "url": "https://www.thealbany.org.uk/events/baby-bear",
+      "venue": "The Albany",
+      "address": "Douglas Way",
+      "postcode": "SE8 4AG",
+      "when": "Saturday 13 March 2027, 10:00, 11:30, 13:30 and 15:00",
+      "price": "£8.50 per person",
+      "age": "0–18 months",
+      "category": "later",
+      "featured": false,
+      "blurb": "A puppetry first theatre trip for babies, with playtime after."
+    },
+    {
+      "title": "Big Red Bath",
+      "url": "https://www.halfmoon.org.uk/events/big-red-bath-mar-27/",
+      "venue": "Half Moon Young People’s Theatre",
+      "address": "43 White Horse Road",
+      "postcode": "E1 0ND",
+      "when": "Thursday 18–Saturday 20 March 2027; Thursday and Friday at 10:30 and 13:30; Saturday at 11:00 and 14:00",
+      "price": "£9 per person",
+      "age": "2–5",
+      "category": "later",
+      "featured": false,
+      "blurb": "The same splashy bathtime show with music by Evergreen, at Half Moon."
+    }
+  ]
 }
